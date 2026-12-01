@@ -1,6 +1,10 @@
-@Nexus.Api_HostAddress = http://localhost:5134
+POST http://localhost:5134/api/incidents
+Content-Type: application/json
 
-GET {{Nexus.Api_HostAddress}}/weatherforecast/
-Accept: application/json
-
-###
+{
+  "title": "Payment Service Failure",
+  "description": "Payment gateway is not responding",
+  "severity": "Medium",
+  "status": "Active",
+  "service": "Payment Gateway"
+}
